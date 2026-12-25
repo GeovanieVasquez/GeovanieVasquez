@@ -1,4 +1,4 @@
-# Hi there 👋
+# Hello 👋
 
 I'm Geovanie Vasquez, a student at the University of Texas at Arlington and a data enthusiast based in Haltom City, Texas.
 
